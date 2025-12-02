@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: PT Sans;
+}
+footer{
+    width: 100%;
+    height: 390px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #C3F2B6;
+}
+.centerfoot{
+    width: 60%;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.verxinfobox{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+}
+.verxinfobox button{
+    width: 182px;
+    height: 45px;
+    background-color: transparent;
+    border: #0C5959 solid 2px;
+    color: 0FBF4D;
+    border-radius: 10px;
+}
+.verxinfobox #hihgtext{
+    font-size: 18px;
+    font-weight: bold;
+    color: #0C5959;
+}
+.verxinfobox p{
+    color: #0C5959;
+    font-size: 14px;
+    line-height: 30px;
+}
+.nizinfobox{
+    height: 100px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.society{
+    width: 189px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.banks{
+    width: 210px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}

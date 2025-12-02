@@ -1,0 +1,167 @@
+.card {
+    border-radius: 10px;
+    border: 1px solid #BBB;
+    width: 350px;
+    height: 486px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: PT Sans;
+    position: relative;
+}
+
+.card .action {
+    border-bottom-left-radius: 10px;
+    border-top-left-radius: 10px;
+    width: 73px;
+    height: 37px;
+    background-color: red;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    font-weight: 700;
+    position: absolute;
+    margin-bottom: 420px;
+    margin-left: 278px;
+    color: white;
+}
+
+.card .action-top {
+    background-color: #F5B146; 
+}
+
+.card__block {
+    width: 80%;
+    height: 90%;
+    display: flex;
+    align-items: flex-start; 
+    justify-content: space-between;
+    flex-direction: column;
+}
+
+.card__block img {
+    width: 100%;
+    height: 40%;
+}
+
+.card__block .stars {
+    width: 40%;
+    height: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.card__block .stars img {
+    width: 20px !important;
+    height: 20px !important;
+}
+
+.card__block h3 {
+    font-size: 25px;
+    margin: 0; 
+}
+
+.card__block .span_block {
+    width: 100%;
+    height: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.card__block .span_block span {
+    font-size: 18px;
+    font-weight: 100;
+}
+
+.card__block .span_block p {
+    font-size: 16px;
+    font-weight: 900;
+    margin: 0;
+}
+
+.card__block .sale {
+    width: 100%;
+    height: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.card__block .sale h4 {
+    font-size: 18px;
+    margin: 0;
+}
+
+.card__block .sale h3 {
+    font-size: 20px;
+    margin: 0;
+}
+
+.card__block .sale h3 span {
+    font-size: 16px;
+    color: red;
+    text-decoration: line-through;
+}
+
+.card__block button {
+    width: 100% !important;
+    height: 45px;
+    background-color: #0FBF4D;
+    color: white;
+    font-size: 18px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    font-family: PT Sans;
+    font-weight: 510;
+}
+.card__block button:hover {
+    background-color: white;
+    color: #0FBF4D;
+    border: #0FBF4D solid 2px;
+}
+
+.card-small {
+    width: 280px;
+    height: 420px;
+}
+
+.card-small .card__block {
+    width: 90%; 
+    height: 90%;
+}
+
+.card-small .card__block img {
+    height: 35%; 
+}
+
+.card-small .card__block h3 {
+    font-size: 20px; 
+}
+
+.card-small .card__block .span_block {
+    height: 20px;
+}
+
+.card-small .card__block .span_block span,
+.card-small .card__block .span_block p {
+    font-size: 14px;
+}
+
+.card-small .card__block .sale h3 {
+    font-size: 18px; 
+}
+
+.card-small .card__block button {
+    height: 40px;
+    font-size: 16px;
+}
+
+.card-small .action,
+.card-small .action-top {
+    margin-bottom: 350px; 
+    margin-left: 205px; 
+}
